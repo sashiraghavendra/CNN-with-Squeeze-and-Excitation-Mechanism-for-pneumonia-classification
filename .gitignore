@@ -1,4 +1,7 @@
 node_modules/
 .env.local
+*.h5
+*.pt
+*.pth
 dist/
 build/
