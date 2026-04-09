@@ -1,0 +1,7 @@
+{
+  "name": "PneumoScan AI",
+  "description": "A high-precision chest X-ray analysis tool for detecting pneumonia using advanced AI, featuring side-by-side visual analysis, clinical reports, and patient history tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
